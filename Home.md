@@ -1,0 +1,1 @@
+For detailed information on the technical documentation of _KoMo2_, [click here.](https://lawrencewarren.github.io/KoMo2/index.html)
